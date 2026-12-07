@@ -1,0 +1,5 @@
+# Copie este arquivo para "db.properties" (na pasta de execução) e ajuste.
+# NUNCA envie o db.properties com sua senha real.
+db.url=jdbc:mysql://localhost:3306/testdb?useUnicode=true&characterEncoding=UTF-8
+db.user=seu_usuario
+db.password=sua_senha
