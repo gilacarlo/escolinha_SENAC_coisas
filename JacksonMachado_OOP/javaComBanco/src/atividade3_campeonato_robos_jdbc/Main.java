@@ -118,6 +118,7 @@ public class Main {
                 primeiroRoboAtacar.registrarDerrota();
                 return true;
             }
+
         }
         // se nenhum desmaiar
         if(robo1.getEnergia() == robo2.getEnergia()){

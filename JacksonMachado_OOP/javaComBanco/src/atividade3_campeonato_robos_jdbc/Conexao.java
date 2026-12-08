@@ -8,9 +8,6 @@ import java.sql.SQLException;
 import java.util.Properties;
 
 public abstract class Conexao {
-    // Valores padrão, iguais ao exemplo da aula (banco local, usuário root, sem senha).
-    // Para usar outros dados sem alterar o código, crie o arquivo "db.properties"
-    // (veja db.properties.example); se ele não existir, valem os padrões abaixo.
     private static final String URL_PADRAO = "jdbc:mysql://localhost:3306/testdb";
     private static final String USUARIO_PADRAO = "root";
     private static final String SENHA_PADRAO = "";
